@@ -111,6 +111,7 @@ fn tracing_init(
 
 #[tokio::main(flavor = "multi_thread")]
 async fn main() -> Result<()> {
+    rustls::crypto::aws_lc_rs::default_provider().install_default().ok();
     let args = Args::parse();
     match args.command {
         Command::Standalone(standalone_args) => {

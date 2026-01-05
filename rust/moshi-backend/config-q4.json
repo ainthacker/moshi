@@ -1,0 +1,13 @@
+{
+    "instance_name": "moshi-q4",
+    "hf_repo": "kyutai/moshiko-candle-q4",
+    "lm_model_file": "model.q4.gguf",
+    "text_tokenizer_file": "tokenizer_spm_32k_3.model",
+    "log_dir": "moshi-logs",
+    "mimi_model_file": "tokenizer-e351c8d8-checkpoint125.safetensors",
+    "mimi_num_codebooks": 8,
+    "static_dir": "../client/dist",
+    "addr": "0.0.0.0",
+    "port": 8998,
+    "cert_dir": "."
+}

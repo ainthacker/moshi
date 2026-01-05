@@ -18,7 +18,7 @@ RUN pip install --no-cache-dir moshi gradio
 EXPOSE 8998
 
 # Set environment variable for the model (with a default value)
-ENV HF_REPO=kyutai/moshiko-pytorch-bf16
+ENV HF_REPO=kyutai/moshiko-candle-q8
 
 # Run the server when the container launches
 CMD python -m moshi.server --gradio-tunnel --hf-repo $HF_REPO
